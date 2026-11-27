@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OneZero — Support</title>
+  <style>
+    :root {
+      --bg: #1A1C29;
+      --surface: #24283B;
+      --border: rgba(255, 255, 255, 0.12);
+      --accent: #FFCC33;
+      --text: #F4F6FB;
+      --muted: rgba(244, 246, 251, 0.68);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Helvetica Neue", sans-serif;
+      background: radial-gradient(circle at 50% 0%, rgba(255, 204, 51, 0.12), transparent 55%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .tiles {
+      display: inline-flex;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .tile {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+      font-weight: 800;
+    }
+    .tile-1 {
+      background: linear-gradient(145deg, #FFD84D, #F5B324);
+      color: #4A2E05;
+      transform: rotate(-6deg);
+      box-shadow: 0 8px 24px rgba(255, 204, 51, 0.35);
+    }
+    .tile-0 {
+      background: linear-gradient(145deg, #F2FBFF, #C7E9F7);
+      color: #486375;
+      transform: rotate(6deg);
+      box-shadow: 0 8px 24px rgba(180, 235, 255, 0.3);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 36px;
+      letter-spacing: 0.5px;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0;
+      font-size: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      color: var(--accent);
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(180deg, #FFD84D, #F5B324);
+      color: #161822;
+      font-weight: 800;
+      padding: 12px 24px;
+      border-radius: 999px;
+      margin-top: 8px;
+      box-shadow: 0 4px 0 #C48810;
+    }
+    .btn:hover { text-decoration: none; filter: brightness(1.05); }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="tiles">
+        <div class="tile tile-1">1</div>
+        <div class="tile tile-0">0</div>
+      </div>
+      <h1>OneZero Support</h1>
+      <p class="subtitle">Clean, tactile block puzzle for iPhone, iPad, and Mac</p>
+    </header>
+
+    <section class="card">
+      <h2>Contact Support / Поддержка</h2>
+      <p>Have a question, found a bug, or want to suggest a new theme or feature? Send us an email and we'll get back to you as soon as possible.</p>
+      <p>Есть вопрос, нашли ошибку или хотите предложить идею? Напишите нам на почту.</p>
+      <a class="btn" href="mailto:garazha.sergey@gmail.com?subject=OneZero%20Support">garazha.sergey@gmail.com</a>
+    </section>
+
+    <section class="card">
+      <h2>How to Play</h2>
+      <ul>
+        <li><strong>Place Pieces:</strong> Drag blocks from the tray onto any empty cells on the board.</li>
+        <li><strong>Clear Lines &amp; Combos:</strong> Complete full rows or columns to clear them and earn combo multipliers.</li>
+        <li><strong>Two Modes:</strong> Play Classic <strong>10×10</strong> or fast-paced Quick <strong>6×6</strong>.</li>
+        <li><strong>Undo &amp; Rescue:</strong> Use up to 3 undos per game, plus a once-per-game <strong>+3 Dots</strong> rescue booster when stuck.</li>
+        <li><strong>Themes &amp; Game Center:</strong> Choose from 6 visual themes and compete on Friends &amp; Global leaderboards.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Privacy Policy</h2>
+      <p>Read our full privacy policy here: <a href="./privacy.html">OneZero Privacy Policy</a>.</p>
+    </section>
+
+    <footer>
+      © 2026 Sergey Garazha · OneZero
+    </footer>
+  </main>
+</body>
+</html>
